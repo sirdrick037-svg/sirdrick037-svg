@@ -4,7 +4,7 @@ I'm a Full Stack Software Engineering graduate from Zindua School, based in Nair
 
 I'm interested in building websites and web applications that solve everyday problems. I enjoy learning new technologies, working on projects and improving my problem-solving skills.
 
-## 🛠️ Technologies I've Worked With
+##  Technologies I've Worked With
 
 - **Frontend:** HTML, CSS, JavaScript, React, Tailwind CSS
 - **Backend:** Python, Django, Django REST Framework
